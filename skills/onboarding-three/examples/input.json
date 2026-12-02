@@ -1,0 +1,17 @@
+{
+  "facts": "The trial lasts 14 days.",
+  "emails": [
+    {
+      "day": 0,
+      "body": "Welcome. Your trial lasts 14 days."
+    },
+    {
+      "day": 3,
+      "body": "Here is the invoice check."
+    },
+    {
+      "day": 7,
+      "body": "Want a walkthrough of the same check?"
+    }
+  ]
+}
